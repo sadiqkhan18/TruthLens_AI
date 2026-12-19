@@ -1,0 +1,22 @@
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+joblib
+opencv-python
+Pillow
+librosa
+soundfile
+streamlit
+python-dotenv
+SQLAlchemy
+psycopg2-binary
+pytest<9
+# jupyter
+ipykernel
+tqdm
+psutil
+
+# torch and torchvision are installed separately (CPU build):
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu

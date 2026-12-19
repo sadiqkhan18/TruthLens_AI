@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+*.db
+uploads/*
+artifacts/*
+!**/.gitkeep
+
+truthlens.egg-info/
+.vscode/
