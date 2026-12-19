@@ -1,0 +1,8 @@
+CPU benchmark: EfficientNet-B0 forward pass, batch 16, 224x224, random input
+Machine: Intel Core Ultra 5 125U, 15.4 GB RAM, no NVIDIA GPU
+torch 2.14.1+cpu
+threads=4: 51.8 images/sec
+threads=6: 65.1 images/sec
+threads=8: 69.0 images/sec
+threads=12: 71.1 images/sec
+Note: model-only speed. Real extraction includes image decoding and will be slower.
