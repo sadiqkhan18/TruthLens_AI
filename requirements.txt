@@ -19,6 +19,7 @@ tqdm
 psutil
 pyarrow
 huggingface_hub
+pillow-heif
 
 # torch and torchvision are installed separately (CPU build):
 # pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
