@@ -1,0 +1,9 @@
+model,setting,train_acc,val_acc,val_precision,val_recall,val_f1,fit_seconds
+LogisticRegression,C=0.001,0.7501,0.7125,0.7114,0.7152,0.7133,1.0519
+LogisticRegression,C=0.01,0.7575,0.7032,0.7022,0.7056,0.7039,1.1502
+LogisticRegression,C=0.1,0.7582,0.6997,0.698,0.704,0.701,1.1893
+LogisticRegression,C=1,0.7577,0.6992,0.6971,0.7045,0.7008,1.1818
+RandomForest,max_depth=10,0.9847,0.672,0.6586,0.7141,0.6853,17.5305
+RandomForest,max_depth=None,1.0,0.6789,0.6662,0.7173,0.6908,29.0804
+SVM_RBF,C=1,0.9229,0.7411,0.7449,0.7333,0.739,491.582
+SVM_RBF,C=10,0.9999,0.7501,0.7476,0.7552,0.7514,1366.3263

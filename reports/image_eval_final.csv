@@ -1,0 +1,9 @@
+split,model,accuracy,precision,recall,f1,TN,FP,FN,TP
+test,FileSizeBaseline,0.585,0.6489,0.3707,0.4718,1498,376,1180,695
+test,SVM_RBF,0.749,0.7513,0.7445,0.7479,1412,462,479,1396
+test,LogisticRegression,0.7218,0.7169,0.7333,0.725,1331,543,500,1375
+test,RandomForest,0.681,0.6705,0.712,0.6906,1218,656,540,1335
+unseen_test,FileSizeBaseline,0.6691,0.7216,0.5506,0.6246,3939,1062,2247,2753
+unseen_test,SVM_RBF,0.6994,0.7298,0.6332,0.6781,3829,1172,1834,3166
+unseen_test,LogisticRegression,0.6799,0.6951,0.641,0.6669,3595,1406,1795,3205
+unseen_test,RandomForest,0.6478,0.6497,0.6414,0.6455,3272,1729,1793,3207
